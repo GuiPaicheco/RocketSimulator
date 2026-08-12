@@ -1,0 +1,28 @@
+{
+  "id": "falcon9",
+  "name": "Falcon 9 Block 5",
+  "manufacturer": "SpaceX",
+  "stages": 2,
+  "stage1": {
+    "dryMassKg": 25200,
+    "fuelMassKg": 411000,
+    "maxSeaLevelThrustKN": 7607,
+    "maxVacuumThrustKN": 8227,
+    "ispSeaLevel": 282,
+    "ispVacuum": 311,
+    "gimbalMaxAngleDeg": 15.0,
+    "landingLegsCount": 4,
+    "finCount": 4
+  },
+  "stage2": {
+    "dryMassKg": 4000,
+    "fuelMassKg": 107500,
+    "maxVacuumThrustKN": 981,
+    "ispVacuum": 348
+  },
+  "fairing": {
+    "massKg": 1900,
+    "heightM": 13.1,
+    "diameterM": 5.2
+  }
+}

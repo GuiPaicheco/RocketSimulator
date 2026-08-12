@@ -1,0 +1,7 @@
+{
+  "gravityMPerSec2": 9.80665,
+  "seaLevelAirPressureKPa": 101.325,
+  "seaLevelAirDensityKgPerM3": 1.225,
+  "fixedTimeStepSec": 0.0166666,
+  "maxDeltaTimeCapSec": 0.1
+}

@@ -1,0 +1,20 @@
+{
+  "gamepadDeadzone": 0.15,
+  "throttleRatePerSec": 0.8,
+  "gimbalRateDegPerSec": 20.0,
+  "rcsTorqueDegPerSec": 45.0,
+  "keyboardBindings": {
+    "pitchUp": "KeyW",
+    "pitchDown": "KeyS",
+    "yawLeft": "KeyA",
+    "yawRight": "KeyD",
+    "rollCCW": "KeyQ",
+    "rollCW": "KeyE",
+    "throttleUp": "ShiftLeft",
+    "throttleDown": "ControlLeft",
+    "stageSeparate": "Space",
+    "payloadEject": "KeyB",
+    "resetPosition": "KeyX",
+    "autoSequence": "KeyY"
+  }
+}

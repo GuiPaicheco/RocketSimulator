@@ -1,0 +1,23 @@
+{
+  "id": "starship",
+  "name": "Starship Super Heavy",
+  "manufacturer": "SpaceX",
+  "stages": 2,
+  "stage1": {
+    "dryMassKg": 200000,
+    "fuelMassKg": 3400000,
+    "maxSeaLevelThrustKN": 74000,
+    "maxVacuumThrustKN": 82000,
+    "ispSeaLevel": 330,
+    "ispVacuum": 350,
+    "gimbalMaxAngleDeg": 15.0,
+    "landingLegsCount": 0,
+    "finCount": 4
+  },
+  "stage2": {
+    "dryMassKg": 100000,
+    "fuelMassKg": 1200000,
+    "maxVacuumThrustKN": 14700,
+    "ispVacuum": 380
+  }
+}

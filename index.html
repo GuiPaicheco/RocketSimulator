@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RocketSimulator - 3D Digital Twin Platform</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  <link rel="stylesheet" href="/src/styles/hud.css" />
+</head>
+<body>
+  <div id="app-container">
+    <!-- WebGL Canvas Mount Container -->
+    <div id="webgl-canvas-container"></div>
+
+    <!-- Aerospace HUD Glassmorphism Overlay -->
+    <div id="hud-overlay">
+      <!-- Left Sidebar Container -->
+      <div class="hud-sidebar left-sidebar">
+        <div id="hud-telemetry-container"></div>
+        <div id="hud-systems-container"></div>
+      </div>
+
+      <!-- Center Container (Top Camera Bar & Bottom Replay Bar) -->
+      <div class="hud-center-column">
+        <div id="hud-camera-container"></div>
+        <div id="hud-replay-container"></div>
+      </div>
+
+      <!-- Right Sidebar Container -->
+      <div class="hud-sidebar right-sidebar">
+        <div id="hud-gamepad-container"></div>
+        <div id="hud-debug-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
