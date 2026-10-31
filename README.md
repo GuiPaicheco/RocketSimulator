@@ -92,3 +92,35 @@ npm run build
 - [ADR 0002: Decoupled Pub/Sub EventBus](docs/adr/0002-decoupled-event-bus.md)
 - [ADR 0003: Single Source of Truth Global State](docs/adr/0003-single-source-of-truth-state.md)
 - [ADR 0004: Unified Input Device Abstraction](docs/adr/0004-unified-input-abstraction.md)
+
+---
+
+## Guia rápido do repositório
+
+Simulador 3D de foguetes em TypeScript e Three.js com controle por teclado e gamepad.
+
+**Contexto:** Simulação experimental.
+
+### Ambiente de desenvolvimento
+
+Requer Node.js e npm. Instale as dependências e inicie o ambiente de desenvolvimento:
+
+```bash
+git clone https://github.com/GuiPaicheco/RocketSimulator.git
+cd RocketSimulator
+npm install
+npm run dev
+```
+
+Consulte o endereço informado pelo servidor no terminal.
+
+| Script | Comando configurado |
+| --- | --- |
+| `npm run dev` | `vite` |
+| `npm run build` | `tsc && vite build` |
+| `npm run preview` | `vite preview` |
+| `npm run test` | `vitest run` |
+
+Se o projeto usar serviços externos, configure suas próprias variáveis de ambiente antes de executar os fluxos integrados. A instalação das dependências não configura banco, autenticação ou serviços remotos.
+
+Consulte os requisitos e as limitações nas seções acima antes de usar o sistema. Esta atualização revisa a documentação; não representa uma nova validação de execução ou de segurança.
